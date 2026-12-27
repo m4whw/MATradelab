@@ -4,7 +4,34 @@
 
 ---
 
-## [v2.5.4] — 2026-10-30 (Current Stable Release)
+## [v2.9.0] — 2026-12-27 (Current Stable Release)
+
+### Highlights
+MA TradeLab v2.9.0 delivers a transformational upgrade across live market intelligence, native institutional multi-charting, AI-assisted analysis, and platform connectivity.
+
+### New Features & Improvements
+- **Yahoo Business Live News + Instant Arabic Translation & Economic Calendar Overhaul**:
+  - Real-time Yahoo Business financial news (`Yahoo Finance` JSON API + MarketWatch/CNBC RSS failover) with 3-minute auto-refresh.
+  - Instant single-batch AI Arabic translation & sentiment tagging backed by a `<1ms` persistent cache.
+  - Economic Calendar P0/P1/P2 overhaul: native C# FairEconomy primary engine, `Surprise %` + color-coded `Actual`, Currency filter, active Impact highlights, 250ms debounced search, event-driven post-release `Actual` polling, and WPF `DataGrid` row virtualization.
+- **Native DeepCharts Interactive Multi-Charting (`v2.6.0 – v2.8.0`)**:
+  - Built-in 60 FPS WPF multi-chart engine (`1` / `2-Split` / `4-Grid` independent panes) with synchronized crosshair, DeepVision/Neptune/ClassicDark themes, and 50,000-bar GZip cache.
+  - Daily/Weekly/Monthly Volume Profile (POC/VAH/VAL/nPOC/Delta/Fading), TPO Market Profile (IB 1.5x/2x, Single Prints, Poor High/Low), Multi-Period VWAP (`±1σ/2σ/3σ`), CVD Candlesticks with automatic divergences, `Skender.Stock.Indicators`, and 100% sandboxed `TradeScript` custom indicators.
+  - 10+ drawing tools, `🌐 Global` per-symbol drawing sync, TradingView-style Top-Left Indicator Legend (`👁`/`⚙`/`✕`), Object Tree, and Right-Click Context Menu.
+- **Internal AI Trading Specialist & Performance Coach (`v2.8.0`)**:
+  - Multi-provider AI hub with isolated profiles for **Gemini 3.5+/3.8/4.x**, **Claude**, **LM Studio / OpenAI-Compatible**, and local **Ollama**, plus automatic local runtime discovery.
+  - 6 institutional chart analysis schools (AMT, VSA, SMC/ICT, Wyckoff, Price Action, Multi-School Confluence) with direct AI chart drawing and Analytics AI Performance Coach.
+- **Real NinjaTrader 8 / MT5 / ATAS 0ms Data, Quant Metrics & Maintenance**:
+  - NinjaTrader 8 native C# 5.0 Add-On with real exchange bars (`/api/bars`), live ticks (`/api/subscribe`), and front-month futures resolution.
+  - Reverse Risk-% Position Sizing, Sharpe/Sortino/Calmar/MaxDD% ratios, Prop Consistency & MaxRiskPerTrade rules, Financial Categories CRUD, SQLite online Backup/Restore & Integrity Check, and LibVLCSharp MA Radio engine.
+
+### Packaging & Integrity (Self-Contained Win-x64)
+- **Windows Setup Installer**: `MATradeLab_Setup.exe` (252.87 MB) — SHA-256: `37f007f1cccd35d21f7c20e881e4e32df49a982e75ace7addde5e0e385275e7e`
+- **Portable Edition**: `MA_TradeLab_v2.9.0_Portable.zip` (182.24 MB) — SHA-256: `0c1fa08b2075c57bf36c4c17b172c0fe0f3e74e84751ea785e1374c38eb7fdb3`
+
+---
+
+## [v2.5.4] — 2026-10-30
 
 ### Highlights
 MA TradeLab v2.5.4 is a major maintenance and feature release introducing a complete offline MT5 historical trade report import system, comprehensive SQLite concurrency enhancements, and production-grade verified packaging.

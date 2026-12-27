@@ -1,12 +1,12 @@
 <div align="center">
 
-# MA TradeLab (v2.5.4)
-### Professional Desktop Trading Journal, Prop Firm Engine & Financial Management
+# MA TradeLab (v2.9.0)
+### Professional Desktop Trading Workstation: Native DeepCharts Multi-Charting, AI Trading Specialist, Prop Firm Engine, Live Financial News & Trading Journal
 
 **English** | [العربية](README.ar.md)
 
-[![Release](https://img.shields.io/badge/Release-v2.5.4-gold?style=for-the-badge&logo=github&logoColor=white)](https://github.com/m4whw/MATradelab/releases/tag/v2.5.4)
-[![Platform](https://img.shields.io/badge/Platform-Windows_10%2B_%7C_64--bit-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/m4whw/MATradelab/releases/tag/v2.5.4)
+[![Release](https://img.shields.io/badge/Release-v2.9.0-gold?style=for-the-badge&logo=github&logoColor=white)](https://github.com/m4whw/MATradelab/releases/tag/v2.9.0)
+[![Platform](https://img.shields.io/badge/Platform-Windows_10%2B_%7C_64--bit-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/m4whw/MATradelab/releases/tag/v2.9.0)
 [![Framework](https://img.shields.io/badge/.NET-8.0_WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![Security](https://img.shields.io/badge/Privacy-100%25_Offline_Local_Storage-2ea44f?style=for-the-badge&logo=sqlite&logoColor=white)](#security--data-privacy)
 
@@ -69,23 +69,30 @@ It unifies an **advanced trade journaling engine**, a **real-time prop complianc
 - **Prop Firm Payout Ledger**: Track evaluation fees, reset costs, and gross/net payouts to calculate true Lifetime Prop ROI.
 - **Tax Reserve Calculator**: Estimate recommended tax allocations from trading profits.
 
-### 5. Economic Calendar & Studio Audio Alerts
-- **Global Macroeconomic Feed**: Tracks Tier-1 economic indicators across the US, Eurozone, UK, Japan, Australia, and Canada.
-- **Studio-Quality Voice Announcements**: Clear human-voice audio alerts 15 minutes, 5 minutes, and 1 minute prior to High-Impact releases.
-- **Customizable Impact Filtering**: Focus exclusively on high-volatility events with instant audio mute capability.
+### 5. Economic Calendar, Yahoo Business Live News & Studio Audio Alerts (v2.9.0)
+- **Upgraded Macroeconomic Radar**: Native C# FairEconomy primary engine with `Surprise %`, color-coded `Actual` results, Currency filter, active Impact highlights, and event-driven post-release `Actual` polling.
+- **Yahoo Business Live News & Instant Arabic Translation**: Real-time financial headlines (`Yahoo Finance` JSON + MarketWatch/CNBC RSS failover), 3-minute auto-refresh, and single-batch AI Arabic translation & sentiment tagging with `<1ms` persistent cache.
+- **Studio-Quality Voice Announcements**: Clear human-voice audio alerts 15 minutes, 5 minutes, and 1 minute prior to High-Impact releases with persisted audio preferences.
 
-### 6. Direct Platform Connectors (MT5, NinjaTrader 8, ATAS)
-- **1-Click Historical MT5 Report Import**: Import HTML reports and CSV files with automatic account provisioning, incremental synchronization, and duplicate skipping.
-- **Zero-Latency MT5 Live Connector**: Local EA synchronization via loopback WebRequest (`http://127.0.0.1:18082`) with zero external API dependencies.
-- **NinjaTrader 8 & ATAS Compatibility**: Direct local log monitoring for CME futures executions and order flow analysis.
+### 6. Native DeepCharts Interactive Multi-Charting Engine (v2.6.0 – v2.8.0)
+- **Built-In 60 FPS WPF Multi-Charting**: 1 / 2-Split / 4-Grid independent panes with synchronized crosshair, DeepVision / Neptune / ClassicDark themes, and 50,000-bar GZip local cache.
+- **Institutional Profiles & Indicators**: Daily/Weekly/Monthly Volume Profile (POC/VAH/VAL/nPOC/Delta/Fading), TPO Market Profile (IB/Single Prints/Poor High-Low), Multi-Period VWAP (`±1σ/2σ/3σ`), CVD Candlesticks + Automatic Divergences, `Skender.Stock.Indicators`, and sandboxed `TradeScript` custom indicators.
+- **Interactive Drawings & Global Sync**: 10+ drawing tools (Trendline, Fib, FRVP, Parallel Channel, Long/Short R:R, AVWAP), `🌐 Global` per-symbol drawing sync, TradingView-style Indicator Legend, and Object Tree.
 
-### 7. DeepCharts & MenthorQ Gamma Converter
-- **Market Maker Positioning**: Parse options gamma levels (Call Resistance, Put Support, High Gamma Strike, Net Zero Gamma).
-- **Automated Price Mapping**: Convert complex options tables into actionable support/resistance price levels.
+### 7. Internal AI Trading Specialist & Performance Coach (v2.8.0)
+- **Multi-Provider AI Hub**: Isolated per-provider profiles for **Gemini 3.5+/3.8/4.x**, **Claude**, **LM Studio / OpenAI-Compatible**, and local **Ollama**, with automatic local runtime discovery.
+- **6 Institutional Chart Analysis Schools**: Auction Market Theory (AMT), Volume Analysis (VSA), Smart Money Concepts (SMC/ICT), Wyckoff, Price Action, and Multi-School Confluence with direct AI chart drawing.
+- **AI Performance Coach**: Analyzes journal expectancy, Sharpe/Sortino/Calmar ratios, and execution discipline directly in Analytics.
 
-### 8. Live Trading Radio & Ambient Focus Station
-- **Integrated Audio Player**: Curated lo-fi beats and ambient soundscapes designed to promote flow-state execution during trading sessions.
-- **Zero Resource Overhead**: Lightweight audio streaming that never impacts UI responsiveness.
+### 8. Direct Platform Connectors & Live 0ms Data (MT5, NinjaTrader 8, ATAS)
+- **NinjaTrader 8 Native Add-On (`:18080`)**: Real exchange bars (`/api/bars`), live 0ms tick streaming (`/api/subscribe`), front-month futures resolution, and automatic execution sync.
+- **1-Click Historical MT5 Report Import & Live EA (`:18082`)**: Offline HTML/CSV parsing + 250ms-throttled live tick/trade bridge.
+- **ATAS Order Flow Connector (`:18081`)**: Direct local HTTP/WebSocket bridge for CME futures executions and live ticks.
+
+### 9. DeepCharts & MenthorQ Gamma Converter, SQLite Backup & LibVLCSharp Radio
+- **MenthorQ Gamma Converter**: Parse options gamma levels into DeepCharts JSON levels.
+- **Online SQLite Backup & Restore**: Live WAL-safe database backup, `PRAGMA integrity_check`, and safety-snapshotted restore.
+- **MA Radio (LibVLCSharp)**: Broadcast-grade audio streaming with 3s adaptive buffer and compact sidebar mini-player.
 
 ---
 
@@ -104,19 +111,19 @@ Comprehensive step-by-step guides are available in both English and Arabic:
 
 ## Download & Verification
 
-MA TradeLab v2.5.4 binaries are published as official GitHub Release assets:
+MA TradeLab v2.9.0 self-contained binaries are published as official GitHub Release assets:
 
 | Package | Filename | Size | SHA-256 Checksum | Download |
 | :--- | :--- | :--- | :--- | :--- |
-| **Setup Installer** | `MATradeLab_Setup.exe` | 161.3 MB | `a2355f7b6a8cff0faefc1ad33ee087d9f82bf79d8001631cf5bcff6638057e19` | [Download Installer](https://github.com/m4whw/MATradelab/releases/download/v2.5.4/MATradeLab_Setup.exe) |
-| **Portable Edition** | `MA_TradeLab_v2.5.4_Portable.zip` | 90.6 MB | `5cc3df2c9aa9919c198a5f6b1b9f1911d1eedf1d0d41b6d55e178d6a8830318e` | [Download Portable](https://github.com/m4whw/MATradelab/releases/download/v2.5.4/MA_TradeLab_v2.5.4_Portable.zip) |
+| **Setup Installer** | `MATradeLab_Setup.exe` | 252.87 MB | `37f007f1cccd35d21f7c20e881e4e32df49a982e75ace7addde5e0e385275e7e` | [Download Installer](https://github.com/m4whw/MATradelab/releases/download/v2.9.0/MATradeLab_Setup.exe) |
+| **Portable Edition** | `MA_TradeLab_v2.9.0_Portable.zip` | 182.24 MB | `0c1fa08b2075c57bf36c4c17b172c0fe0f3e74e84751ea785e1374c38eb7fdb3` | [Download Portable](https://github.com/m4whw/MATradelab/releases/download/v2.9.0/MA_TradeLab_v2.9.0_Portable.zip) |
 
-All official checksums are listed in [SHA256SUMS.txt](https://github.com/m4whw/MATradelab/releases/download/v2.5.4/SHA256SUMS.txt).
+All official checksums are listed in [SHA256SUMS.txt](https://github.com/m4whw/MATradelab/releases/download/v2.9.0/SHA256SUMS.txt).
 
 ### Verifying Hashes in Windows PowerShell:
 ```powershell
 Get-FileHash -Algorithm SHA256 "MATradeLab_Setup.exe"
-Get-FileHash -Algorithm SHA256 "MA_TradeLab_v2.5.4_Portable.zip"
+Get-FileHash -Algorithm SHA256 "MA_TradeLab_v2.9.0_Portable.zip"
 ```
 
 ---
@@ -125,8 +132,8 @@ Get-FileHash -Algorithm SHA256 "MA_TradeLab_v2.5.4_Portable.zip"
 
 | Parameter | Specification |
 | :--- | :--- |
-| **Current Version** | `v2.5.4` |
-| **Release Date** | October 30, 2026 |
+| **Current Version** | `v2.9.0` |
+| **Release Date** | December 27, 2026 |
 | **Target Framework** | Microsoft .NET 8.0 (WPF, x64) |
 | **Supported OS** | Windows 10 (1903+) / Windows 11 (64-bit) |
 | **Database Engine** | Embedded SQLite 3 (WAL mode enabled) |

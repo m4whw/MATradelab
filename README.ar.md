@@ -1,12 +1,12 @@
 <div align="center">
 
-# MA TradeLab (الإصدار v2.5.4)
-### محطة عمل التداول المتكاملة: سجل التداول الذكي، محرك حماية شركات التمويل، والإدارة المالية الشخصية
+# MA TradeLab (الإصدار v2.9.0)
+### محطة عمل التداول المتكاملة: رسوم بيانية DeepCharts متعددة الشارتات، محلل ذكاء اصطناعي، محرك شركات التمويل، أخبار Yahoo Business الحية، وسجل التداول الذكي
 
 [English](README.md) | **العربية**
 
-[![Release](https://img.shields.io/badge/Release-v2.5.4-gold?style=for-the-badge&logo=github&logoColor=white)](https://github.com/m4whw/MATradelab/releases/tag/v2.5.4)
-[![Platform](https://img.shields.io/badge/Platform-Windows_10%2B_%7C_64--bit-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/m4whw/MATradelab/releases/tag/v2.5.4)
+[![Release](https://img.shields.io/badge/Release-v2.9.0-gold?style=for-the-badge&logo=github&logoColor=white)](https://github.com/m4whw/MATradelab/releases/tag/v2.9.0)
+[![Platform](https://img.shields.io/badge/Platform-Windows_10%2B_%7C_64--bit-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/m4whw/MATradelab/releases/tag/v2.9.0)
 [![Framework](https://img.shields.io/badge/.NET-8.0_WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![Security](https://img.shields.io/badge/Privacy-100%25_Offline_Local_Storage-2ea44f?style=for-the-badge&logo=sqlite&logoColor=white)](#الأمان-والخصوصية)
 
@@ -69,23 +69,30 @@
 - **سجل سحوبات شركات التمويل**: تتبع رسوم التقييم والسحوبات المستلمة لحساب العائد الحقيقي على الاستثمار (Lifetime Prop ROI).
 - **حاسبة الاحتياطي الضريبي**: تقدير المخصصات والضرائب المستحقة وتخطيط السحوبات الشخصية المنتظمة.
 
-### 5. تقويم الأخبار الاقتصادية والتنبيهات الصوتية الحية
-- **تغذية اقتصادية مباشرة**: متابعة أهم مؤشرات الاقتصاد الكلي العالمية (أمريكا، أوروبا، بريطانيا، اليابان، أستراليا، كندا).
-- **تنبيهات صوتية مسجلة باستوديو احترافي**: تنبيهات بصوت بشري واضح قبل صدور الأخبار الكبرى بـ 15 دقيقة و 5 دقائق ودقيقة واحدة.
-- **تصفية مخصصة حسب الأهمية**: تركيز كامل على البيانات المؤثرة مع إمكانية الكتم السريع بنقرة واحدة.
+### 5. تقويم الأخبار الاقتصادية، أخبار Yahoo Business الحية، والتنبيهات الصوتية (v2.9.0)
+- **رادار اقتصادي مطور**: محرك C# أصلي (FairEconomy) مع حساب `Surprise %` وتلوين النتائج الفعلية، فلتر العملات، وتحديث تلقائي بعد الصدور.
+- **أخبار Yahoo Business الحية + ترجمة عربية فورية**: أخبار الأسواق لحظياً (`Yahoo Finance` JSON + احتياطي MarketWatch/CNBC RSS)، تحديث تلقائي كل 3 دقائق، وترجمة عربية فورية دفعة واحدة مع تصنيف المشاعر وكاش دائم (`<1ms`).
+- **تنبيهات صوتية مسجلة باستوديو احترافي**: تنبيهات بصوت بشري واضح قبل صدور الأخبار الكبرى بـ 15 دقيقة و 5 دقائق ودقيقة واحدة مع حفظ دائم للإعدادات.
 
-### 6. الموصلات المباشرة للمنصات (MT5, NinjaTrader 8, ATAS)
-- **استيراد سجلات MT5 التاريخية بنقرة واحدة**: قراءة تقارير HTML وملفات CSV مع الإضافة التلقائية للحساب والمزامنة التزايدية ومنع التكرار.
-- **موصل حي مباشر لمنصة MT5**: مزامنة عبر إكسبيرت محلي بنسبة 100% عبر WebRequest (`http://127.0.0.1:18082`) بدون أي مفاتيح خارجية.
-- **توافق كامل مع NinjaTrader 8 و ATAS**: قراءة لحظية لتنفيذات العقود الآجلة وتدفق السيولة.
+### 6. محرك الرسوم البيانية المدمج متعدد الشارتات DeepCharts (v2.6.0 – v2.8.0)
+- **رسوم بيانية أصلية 60 FPS**: تخطيطات متعددة مستقلة (`1` / `2` / `4`) مع تزامن المؤشر المتقاطع، ثيمات DeepVision / Neptune / ClassicDark، وكاش محلي مضغوط حتى 50,000 شمعة.
+- **بروفيلات ومؤشرات مؤسسية**: Volume Profile يومي/أسبوعي/شهري (POC/VAH/VAL/nPOC/Delta/Fading)، وبروفيل السوق TPO، و VWAP متعدد الفترات (`±1σ/2σ/3σ`)، وشموع CVD مع اكتشاف الدايفرجنس الآلي، ومكتبة `Skender.Stock.Indicators`، ولغة `TradeScript` المعزولة.
+- **أدوات رسم تفاعلية ومزامنة شاملة**: أكثر من 10 أدوات رسم (Trendline، Fib، FRVP، Parallel Channel، R:R، AVWAP)، ومزامنة `🌐 Global` لكل رمز، وشريط مؤشرات علوي بنمط TradingView وشجرة كائنات مستقلة.
 
-### 7. محول مستويات الجاما (DeepCharts & MenthorQ)
-- **قراءة مراكز كبار صناع السوق**: تحليل مستويات الجاما لخيارات المؤشرات (Call Resistance, Put Support, High Gamma Strike).
-- **التحويل التلقائي لمستويات سعرية**: رسم مستويات الدعم والمقاومة بدقة على الشارتات.
+### 7. المحلل الذكي للتداول ومدرب الأداء بالذكاء الاصطناعي (v2.8.0)
+- **بنية ذكاء اصطناعي متعددة المزودين**: ملفات معزولة لكل مزود (**Gemini 3.5+/3.8/4.x**، و **Claude**، و **LM Studio / OpenAI-Compatible**، و **Ollama** المحلي) مع فحص تلقائي للبيئات المحلية.
+- **6 مدارس تحليل مؤسسية**: نظرية المزاد (AMT)، تحليل الفوليوم (VSA)، مفاهيم المال الذكي (SMC/ICT)، وايكوف (Wyckoff)، البرايس أكشن، والدمج الشامل مع الرسم المباشر على الشارت.
+- **مدرب الأداء (AI Performance Coach)**: تحليل التوقع الرياضي ومعاملات Sharpe/Sortino/Calmar داخل صفحة التحليلات.
 
-### 8. راديو التداول المباشر ومحطة التركيز الذهني
-- **مشغل موسيقى هادئة مدمج**: مسارات Lo-Fi وموجات ألفا صوتية تساعد على الهدوء والتركيز خلال ساعات السوق.
-- **بدون أي استهلاك للعتاد**: تشغيل خفيف بالكامل دون أي تأثير على سرعة الجهاز أو دقة التداول.
+### 8. الموصلات المباشرة للمنصات وبيانات 0ms الحية (MT5, NinjaTrader 8, ATAS)
+- **إضافة NinjaTrader 8 الأصلية (`:18080`)**: الشموع الحقيقية بحجم التداول الفعلي (`/api/bars`) وتدفق الأسعار الحي (`/api/subscribe`) مع اتصال تلقائي وحل العقود الشهرية النشطة.
+- **استيراد سجلات MT5 التاريخية بنقرة واحدة والإكسبيرت الحي (`:18082`)**: قراءة تقارير HTML/CSV بدون إنترنت + جسر حي للأسعار والصفقات.
+- **موصل ATAS لتدفق الأوامر (`:18081`)**: ربط محلي مباشر لتنفيذات العقود الآجلة وتدفق السيولة.
+
+### 9. محول مستويات الجاما، النسخ الاحتياطي لـ SQLite، وراديو MA Radio (LibVLCSharp)
+- **محول مستويات الجاما (MenthorQ)**: تحويل مستويات الجاما إلى صيغة DeepCharts.
+- **نسخ احتياطي واستعادة آمنة لـ SQLite**: نسخ احتياطي مباشر بوضع WAL، وفحص سلامة (`PRAGMA integrity_check`)، واستعادة محمية.
+- **راديو MA Radio (LibVLCSharp)**: بث مستقر بمخزن مؤقت 3 ثوانٍ ومشغل مصغر مدمج بالشريط الجانبي.
 
 ---
 
@@ -104,19 +111,19 @@
 
 ## التحميل والتحقق من البصمات
 
-تتوفر ملفات إصدار MA TradeLab v2.5.4 كملفات رسمية عبر منصة GitHub:
+تتوفر ملفات إصدار MA TradeLab v2.9.0 المدمجة بالكامل كملفات رسمية عبر منصة GitHub:
 
 | الحزمة | اسم الملف | الحجم | بصمة التحقق SHA-256 | التحميل |
 | :--- | :--- | :--- | :--- | :--- |
-| **مثبت الإعداد** | `MATradeLab_Setup.exe` | 161.3 ميجابايت | `a2355f7b6a8cff0faefc1ad33ee087d9f82bf79d8001631cf5bcff6638057e19` | [تحميل برنامج التثبيت](https://github.com/m4whw/MATradelab/releases/download/v2.5.4/MATradeLab_Setup.exe) |
-| **النسخة المحمولة** | `MA_TradeLab_v2.5.4_Portable.zip` | 90.6 ميجابايت | `5cc3df2c9aa9919c198a5f6b1b9f1911d1eedf1d0d41b6d55e178d6a8830318e` | [تحميل النسخة المحمولة](https://github.com/m4whw/MATradelab/releases/download/v2.5.4/MA_TradeLab_v2.5.4_Portable.zip) |
+| **مثبت الإعداد** | `MATradeLab_Setup.exe` | 252.87 ميجابايت | `37f007f1cccd35d21f7c20e881e4e32df49a982e75ace7addde5e0e385275e7e` | [تحميل برنامج التثبيت](https://github.com/m4whw/MATradelab/releases/download/v2.9.0/MATradeLab_Setup.exe) |
+| **النسخة المحمولة** | `MA_TradeLab_v2.9.0_Portable.zip` | 182.24 ميجابايت | `0c1fa08b2075c57bf36c4c17b172c0fe0f3e74e84751ea785e1374c38eb7fdb3` | [تحميل النسخة المحمولة](https://github.com/m4whw/MATradelab/releases/download/v2.9.0/MA_TradeLab_v2.9.0_Portable.zip) |
 
-قائمة البصمات الكاملة متوفرة في ملف [SHA256SUMS.txt](https://github.com/m4whw/MATradelab/releases/download/v2.5.4/SHA256SUMS.txt).
+قائمة البصمات الكاملة متوفرة في ملف [SHA256SUMS.txt](https://github.com/m4whw/MATradelab/releases/download/v2.9.0/SHA256SUMS.txt).
 
 ### أمر التحقق من البصمة الرقمية عبر PowerShell:
 ```powershell
 Get-FileHash -Algorithm SHA256 "MATradeLab_Setup.exe"
-Get-FileHash -Algorithm SHA256 "MA_TradeLab_v2.5.4_Portable.zip"
+Get-FileHash -Algorithm SHA256 "MA_TradeLab_v2.9.0_Portable.zip"
 ```
 
 ---
@@ -125,8 +132,8 @@ Get-FileHash -Algorithm SHA256 "MA_TradeLab_v2.5.4_Portable.zip"
 
 | البند | المواصفة |
 | :--- | :--- |
-| **الإصدار الحالي** | `v2.5.4` |
-| **تاريخ الإصدار** | 30 أكتوبر 2026 |
+| **الإصدار الحالي** | `v2.9.0` |
+| **تاريخ الإصدار** | 27 ديسمبر 2026 |
 | **بيئة التطوير الأساسية** | Microsoft .NET 8.0 (WPF, x64) |
 | **أنظمة التشغيل المدعومة** | Windows 10 (1903+) / Windows 11 (64-bit) |
 | **محرك قاعدة البيانات** | SQLite 3 المدمج (تفعيل وضع WAL) |
